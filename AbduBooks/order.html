@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order | Abdu Books</title>
+  <link rel="stylesheet" href="styles/order.css">
+</head>
+<body>
+
+<nav>
+  <input type="checkbox" id="sidebar-active">
+  <label for="sidebar-active" class="open-sidebar-button">
+    <svg xmlns="http://www.w3.org/2000/svg" height="32" viewBox="0 -960 960 960" width="32"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+  </label>
+  <label id="overlay" for="sidebar-active"></label>
+
+  <div class="links-container">
+    <label for="sidebar-active" class="close-sidebar-button">
+      <svg xmlns="http://www.w3.org/2000/svg" height="32" viewBox="0 -960 960 960" width="32"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+    </label>
+
+    <a class="home-link" href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="contact.php">Contact</a>
+    <a href="about.html">About</a>
+  </div>
+</nav>
+
+<main>
+  <!-- Book Info Card -->
+  <div class="book-card">
+    <img id="book-image" src="images/img1.jpg" alt="Book Cover">
+    <h3 id="book-title">Book Title</h3>
+    <p class="price" id="book-price">$25</p>
+  </div>
+
+  <!-- Order Form -->
+  <div class="order-container">
+    <h2>Order Your Book</h2>
+    <form id="orderForm" action="https://formsubmit.co/your-email@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="book_title" id="hidden-title">
+      <input type="hidden" name="book_price" id="hidden-price">
+      <input type="hidden" name="book_image" id="hidden-img">
+
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Your Full Name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="+251 900 000 000" required>
+
+      <label for="address">Shipping Address</label>
+      <textarea id="address" name="address" rows="3" placeholder="Street, City, Region" required></textarea>
+
+      <label for="country">Country</label>
+      <input type="text" id="country" name="country" placeholder="Enter Your Country" required>
+
+      <label for="payment">Payment Method</label>
+      <select id="payment" name="payment" required>
+        <option value="">Select Payment</option>
+        <option value="telebirr">Telebirr</option>
+        <option value="cbe">CBE Birr / Bank Transfer</option>
+        <option value="paypal">PayPal</option>
+        <option value="card">Credit / Debit Card</option>
+      </select>
+
+      <label for="transaction">Transaction ID</label>
+      <input type="text" id="transaction" name="transaction" placeholder="Enter Transaction Reference" required>
+
+      <button type="submit">Place Order</button>
+      <p id="success-message" style="color:green; display:none;">✅ Your order has been submitted successfully!</p>
+    </form>
+  </div>
+</main>
+
+<script>
+  // Auto-fill book info from URL
+  const params = new URLSearchParams(window.location.search);
+  const bookTitle = params.get("title") || "Book Title";
+  const bookPrice = params.get("price") || "25";
+  const bookImage = params.get("img") || "images/img1.jpg";
+
+  document.getElementById("book-title").textContent = bookTitle;
+  document.getElementById("book-price").textContent = "$" + bookPrice;
+  document.getElementById("book-image").src = bookImage;
+
+  document.getElementById("hidden-title").value = bookTitle;
+  document.getElementById("hidden-price").value = bookPrice;
+  document.getElementById("hidden-img").value = bookImage;
+
+  // Success message
+  const form = document.getElementById("orderForm");
+  form.addEventListener("submit", function() {
+    const msg = document.getElementById("success-message");
+    msg.style.display = "block";
+    setTimeout(() => { msg.style.display = "none"; }, 4000);
+  });
+</script>
+</body>
+</html>

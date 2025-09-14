@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Books | Abdu Books</title>
+  <link rel="stylesheet" href="styles/home.css">
+  <style>
+    .search-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin: 0 0 20px 0;
+    }
+    .search-input {
+      flex: 1;
+      padding: 10px 15px;
+      font-size: 16px;
+      border: 2px solid #ccc;
+      border-right: none;
+      border-radius: 25px 0 0 25px;
+      outline: none;
+      max-width: 400px;
+      min-width: 100px;
+    }
+    .search-input:focus {
+      border-color: #007BFF;
+    }
+    .search-button {
+      padding: 10px 15px;
+      border: 2px solid #007BFF;
+      border-left: none;
+      background-color: #007BFF;
+      border-radius: 0 25px 25px 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .search-button:hover {
+      background-color: #0056b3;
+    }
+    .search-button svg {
+      width: 20px;
+      height: 20px;
+      fill: white;
+    }
+    .buy-btn {
+      display: inline-block;
+      padding: 10px 16px;
+      background-color: #006aff;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s ease;
+      margin-top: 10px;
+    }
+    .buy-btn:hover {
+      background-color: #0050cc;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <input type="checkbox" id="sidebar-active">
+    <label for="sidebar-active" class="open-sidebar-button">
+      <svg xmlns="http://www.w3.org/2000/svg" height="32" viewBox="0 -960 960 960" width="32"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+    </label>
+    <label id="overlay" for="sidebar-active"></label>
+
+    <div class="links-container">
+      <label for="sidebar-active" class="close-sidebar-button">
+        <svg xmlns="http://www.w3.org/2000/svg" height="32" viewBox="0 -960 960 960" width="32"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+      </label>
+
+      <a class="home-link" href="home.html">Home</a>
+      <a href="books.html" target="_blank">Books</a>
+      <a href="contact.html" target="_blank">Contact</a>
+      <a href="about.html" target="_blank">About</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>All Books</h1>
+    <div class="search-container">
+      <input type="text" class="search-input" placeholder="Search All Books...">
+      <button class="search-button" title="Search">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#fff"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+      </button>
+    </div>
+
+    <div class="top-books">
+      
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (1).jpg" alt="Book 1">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">መዳን እና መዳን በ ኢስላም</h3>
+          <h4 class="price-tag">$10.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=መዳን+እና+መዳን+በ+ኢስላም&price=10.99&img=images/book%20(1).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (2).jpg" alt="Book 2">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ድብቅ ብዥታዎች</h3>
+          <h4 class="price-tag">$11.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ድብቅ+ብዥታዎች&price=11.99&img=images/book%20(2).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (3).jpg" alt="Book 3">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ከቁርአን መልእክቶች</h3>
+          <h4 class="price-tag">$12.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ከቁርአን+መልእክቶች&price=12.99&img=images/book%20(3).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (4).jpg" alt="Book 4">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ክአላህ ጋር</h3>
+          <h4 class="price-tag">$13.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ክአላህ+ጋር&price=13.99&img=images/book%20(4).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (5).jpg" alt="Book 5">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የማር ጠብታ</h3>
+          <h4 class="price-tag">$14.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የማር+ጠብታ&price=14.99&img=images/book%20(5).jpg">Buy Now</a>
+      </div>
+
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (6).jpg" alt="Book 6">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ሴትነት በኢስላም</h3>
+          <h4 class="price-tag">$15.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ሴትነት+በኢስላም&price=15.99&img=images/book%20(6).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (7).jpg" alt="Book 7">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ተቅዋ</h3>
+          <h4 class="price-tag">$16.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ተቅዋ&price=16.99&img=images/book%20(7).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (8).jpg" alt="Book 8">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ኢስላምና በ20ኛው ክፍለ ዘመን</h3>
+          <h4 class="price-tag">$17.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ኢስላምና+በ20ኛው+ክፍለ+ዘመን&price=17.99&img=images/book%20(8).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (9).jpg" alt="Book 9">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ለውጥ</h3>
+          <h4 class="price-tag">$18.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ለውጥ&price=18.99&img=images/book%20(9).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (10).jpg" alt="Book 10">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">አይነታው ነቢይ</h3>
+          <h4 class="price-tag">$19.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=አይነታው+ነቢይ&price=19.99&img=images/book%20(10).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (11).jpg" alt="Book 11">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ይህ ነው ኢስላም</h3>
+          <h4 class="price-tag">$20.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ይህ+ነው+ኢስላም&price=20.99&img=images/book%20(11).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (12).jpg" alt="Book 12">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የኢማን ምጥቀት መለኪያዎች</h3>
+          <h4 class="price-tag">$21.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የኢማን+ምጥቀት+መለኪያዎች&price=21.99&img=images/book%20(12).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (13).jpg" alt="Book 13">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ኢስላማዊ ስነ-ስርኣቶች</h3>
+          <h4 class="price-tag">$22.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ኢስላማዊ+ስነ-ስርኣቶች&price=22.99&img=images/book%20(13).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (14).jpg" alt="Book 14">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">መቶ ሀዲስ አል-ቁድስ</h3>
+          <h4 class="price-tag">$23.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=መቶ+ሀዲስ+አል-ቁድስ&price=23.99&img=images/book%20(14).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (15).jpg" alt="Book 15">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ኸዋሪጅ እና ሺዓ</h3>
+          <h4 class="price-tag">$24.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ኸዋሪጅ+እና+ሺዓ&price=24.99&img=images/book%20(15).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (16).jpg" alt="Book 16">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የኢስላማዊ ጥበብ ውርሳችን</h3>
+          <h4 class="price-tag">$25.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የኢስላማዊ+ጥበብ+ውርሳችን&price=25.99&img=images/book%20(16).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (17).jpg" alt="Book 17">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ኣስደናቂ የሕክምና ጥበብ</h3>
+          <h4 class="price-tag">$26.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ኣስደናቂ+የሕክምና+ጥበብ&price=26.99&img=images/book%20(17).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (18).jpg" alt="Book 18">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ሰላሁዲን አል-አዩቢ</h3>
+          <h4 class="price-tag">$27.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ሰላሁዲን+አል-አዩቢ&price=27.99&img=images/book%20(18).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (19).jpg" alt="Book 19">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ሕልም አለኝ</h3>
+          <h4 class="price-tag">$28.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ሕልም+አለኝ&price=28.99&img=images/book%20(19).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (20).jpg" alt="Book 20">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የሁለት ዓለም ጀነት</h3>
+          <h4 class="price-tag">$29.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የሁለት+ዓለም+ጀነት&price=29.99&img=images/book%20(20).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (21).jpg" alt="Book 21">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ቶጲያ</h3>
+          <h4 class="price-tag">$30.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ቶጲያ&price=30.99&img=images/book%20(21).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (22).jpg" alt="Book 22">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የአውቀት ኃይል በኢስካም</h3>
+          <h4 class="price-tag">$31.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የአውቀት+ኃይል+በኢስካም&price=31.99&img=images/book%20(22).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (23).jpg" alt="Book 23">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የቁርኣን ዳራ</h3>
+          <h4 class="price-tag">$32.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የቁርኣን+ዳራ&price=32.99&img=images/book%20(23).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (24).jpg" alt="Book 24">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የፍልስጤም የነፃነትና የፍትህ ጥያቄ</h3>
+          <h4 class="price-tag">$33.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የፍልስጤም+የነፃነትና+የፍትህ+ጥያቄ&price=33.99&img=images/book%20(24).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (25).jpg" alt="Book 25">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የተደበቀው እውነት</h3>
+          <h4 class="price-tag">$34.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የተደበቀው+እውነት&price=34.99&img=images/book%20(25).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (26).jpg" alt="Book 26">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የውሙል ቂያማ</h3>
+          <h4 class="price-tag">$35.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የውሙል+ቂያማ&price=35.99&img=images/book%20(26).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (27).jpg" alt="Book 27">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የሙስሊም ሥነ-ምግባር</h3>
+          <h4 class="price-tag">$36.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የሙስሊም+ሥነ-ምግባር&price=36.99&img=images/book%20(27).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (28).jpg" alt="Book 28">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ኑ! ረሱላችንን እንውደድ</h3>
+          <h4 class="price-tag">$37.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ኑ!+ረሱላችንን+እንውደድ&price=37.99&img=images/book%20(28).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (29).jpg" alt="Book 29">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">500 (ሰ.ዐ.ወ)የነቢዩባሕሪያት</h3>
+          <h4 class="price-tag">$38.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=500+(ሰ.ዐ.ወ)የነቢዩባሕሪያት&price=38.99&img=images/book%20(29).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (30).jpg" alt="Book 30">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የሥላሴ እሳቤ</h3>
+          <h4 class="price-tag">$39.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የሥላሴ+እሳቤ&price=39.99&img=images/book%20(30).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (31).jpg" alt="Book 31">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">የሚያጓጓ ጥምረት</h3>
+          <h4 class="price-tag">$40.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=የሚያጓጓ+ጥምረት&price=40.99&img=images/book%20(31).jpg">Buy Now</a>
+      </div>
+    
+      <div class="top-book">
+        <img class="top-book-img" src="images/book (32).jpg" alt="Book 32">
+        <div class="top-book-desc">
+          <h3 class="top-book-title">ሙሐመድ(ሰ.ዐ.ወ) የታላቆች ታላቅ</h3>
+          <h4 class="price-tag">$41.99</h4>
+        </div>
+        <a class="buy-btn" href="order.html?title=ሙሐመድ(ሰ.ዐ.ወ)+የታላቆች+ታላቅ&price=41.99&img=images/book%20(32).jpg">Buy Now</a>
+      </div>
+    
+    </div>
+
+    <p id="no-books" style="display:none; text-align:center; margin-top:20px; font-size: 24px; font-weight: bold;">No books found.</p>
+  </main>
+
+  <script>
+    // Search filter
+    const searchInput = document.querySelector(".search-input");
+    const books = document.querySelectorAll(".top-book");
+    const noBooksMsg = document.getElementById("no-books");
+    searchInput.addEventListener("keyup", function() {
+      const query = this.value.toLowerCase();
+      let anyVisible = false;
+      books.forEach(book => {
+        const title = book.querySelector(".top-book-title").textContent.toLowerCase();
+        if (title.includes(query)) {
+          book.style.display = "";
+          anyVisible = true;
+        } else {
+          book.style.display = "none";
+        }
+      });
+      noBooksMsg.style.display = anyVisible ? "none" : "block";
+    });
+  </script>
+
+</body>
+</html>
